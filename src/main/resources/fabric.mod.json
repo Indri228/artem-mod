@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "misha",
+  "version": "${version}",
+  "name": "Миша",
+  "description": "Дружелюбная кошка-компаньон Миша.",
+  "authors": ["Миша"],
+  "environment": "*",
+  "accessWidener": "misha.accesswidener",
+  "entrypoints": {
+    "main": ["com.example.misha.MishaMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
